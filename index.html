@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JUNHO VIOLETA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+</head>
+<body>
+<div class="container">
+
+  <!-- CABEÇALHO -->
+  <header>
+    <nav role="navigation" class="primary-navigation">
+      <ul>
+        <li><a href="homepage.html" class="ativo">Home</a></li>
+        <li><a href="conscientização.html">Conscientização</a></li>
+        <li><a href="identificação.html">Identificação</a></li>
+        <li><a href="prevenção.html">Prevenção</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-content">
+      <div class="logo-block">
+        <img class="logo" src="assents/logo idosos.png" alt="Logo Junho Violeta">
+      </div>
+      <div class="header-text">
+        <div class="data">15 <br> Julho</div>
+        <h4>Junho Violeta</h4>
+        <h1>Silêncio também é violência.<br>Proteja quem sempre cuidou de você.</h1>
+        <br>
+        <p>Dia Mundial de Conscientização da Violência contra a Pessoa Idosa · Respeito a todas as fases da vida</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+
+    <!-- Números de impacto -->
+    <div class="important-content">
+      <section>
+        <div class="items-wrapper">
+          <div class="item">172,4 mil <br> denúncias em 2025</div>
+          <div class="item">cerca de 2.800 <br> registros diários </div>
+          <div class="item"> 79,6% <br> de aumento em relação a 2022</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- O que é o Junho Violeta -->
+    <section>
+      <h1>Por que junho violeta?</h1>
+      <p>O dia 15 de junho foi estabelecido pela ONU em 2006 como o Dia Mundial de Conscientização da Violência contra a Pessoa Idosa. No Brasil, o mês inteiro foi adotado como período de mobilização. A cor violeta simboliza respeito, dignidade e o compromisso com a proteção das pessoas que envelheceram.</p>
+      <p>A campanha atual do Ministério dos Direitos Humanos e da Cidadania traz o mote <b>"Respeito a todas as fases da vida"</b> e foca no combate ao idadismo (o preconceito estrutural contra a idade) como uma das raízes da violência contra o idoso.</p>
+
+    </section>
+
+    <!-- Gráficos: Perfil das Vítimas -->
+    <section>
+      <h1>Perfil das vítimas de violência contra pessoas idosas</h1>
+
+      <div class="metrics">
+        <div class="metric"><div class="metric-val">65,8%</div><div class="metric-label">das vítimas são mulheres</div></div>
+        <div class="metric"><div class="metric-val">80%</div><div class="metric-label">dos casos ocorrem dentro de casa</div></div>
+        <div class="metric"><div class="metric-val">54,8%</div><div class="metric-label">dos agressores são filhos/filhas</div></div>
+        <div class="metric"><div class="metric-val">80%</div><div class="metric-label">das violências ocorrem diariamente</div></div>
+      </div>
+
+      <div class="charts">
+        <div class="chart-box">
+          <div class="chart-title">Sexo das vítimas</div>
+          <div class="legend">
+            <span><span class="legend-sq" style="background:#6B3FA0"></span>Mulheres 65,8%</span>
+            <span><span class="legend-sq" style="background:#B085D0"></span>Homens 34,2%</span>
+          </div>
+          <div style="position:relative; height:180px;"><canvas id="c1"></canvas></div>
+        </div>
+
+        <div class="chart-box">
+          <div class="chart-title">Faixa etária das vítimas</div>
+          <div class="legend">
+            <span><span class="legend-sq" style="background:#6B3FA0"></span>60–69 anos</span>
+            <span><span class="legend-sq" style="background:#9B6DC0"></span>70–79 anos</span>
+            <span><span class="legend-sq" style="background:#C9A0E0"></span>80+ anos</span>
+          </div>
+          <div style="position:relative; height:180px;"><canvas id="c2"></canvas></div>
+        </div>
+
+        <div class="chart-box">
+          <div class="chart-title">Raça/cor das vítimas</div>
+          <div class="legend">
+            <span><span class="legend-sq" style="background:#6B3FA0"></span>Brancas 49%</span>
+            <span><span class="legend-sq" style="background:#9B6DC0"></span>Pretas e pardas 47,8%</span>
+            <span><span class="legend-sq" style="background:#DCC0EE"></span>Outras 3,2%</span>
+          </div>
+          <div style="position:relative; height:180px;"><canvas id="c3"></canvas></div>
+        </div>
+
+        <div class="chart-box">
+          <div class="chart-title">Perfil dos agressores</div>
+          <div class="legend">
+            <span><span class="legend-sq" style="background:#6B3FA0"></span>Filhos/filhas 54,8%</span>
+            <span><span class="legend-sq" style="background:#9B6DC0"></span>Vizinhos 6%</span>
+            <span><span class="legend-sq" style="background:#B085D0"></span>Netos 4,4%</span>
+            <span><span class="legend-sq" style="background:#DCC0EE"></span>Outros 34,8%</span>
+          </div>
+          <div style="position:relative; height:180px;"><canvas id="c4"></canvas></div>
+        </div>
+      </div>
+
+      <p class="source">Fonte: Ouvidoria Nacional de Direitos Humanos (ONDH) e Sinan/Ministério da Saúde, 2024.</p>
+    </section>
+    <section> <!--A subnotificação: por que tantos casos ficam ocultos?-->
+  <h1>por que tantos casos ficam ocultos?</h1>
+  <p>Pesquisas de autorrelato estimam que cerca de 10% dos idosos já sofreram algum tipo de abuso mas especialistas são unânimes: o número real é muito maior. Os principais obstáculos à denúncia são:</p>
+  <p>O pacto de silêncio familiar: 
+Nas relações intrafamiliares, existe simultaneamente uma cumplicidade e um medo que se impõem pelo autoritarismo do agressor ou pelo vínculo afetivo entre vítima e agressor. A denúncia provocaria o rompimento dessa confiança e para muitos idosos, a perspectiva de ver um filho preso ou de ficar sem o único cuidador disponível é mais aterrorizante do que a própria violência.</p>
+<p>A culpa e a vergonha: 
+O idoso vítima de violência intrafamiliar convive com o medo, com a culpa, por ser o próprio filho o agressor, e com a vergonha diante da família e da comunidade. Esses sentimentos são explorados pelo agressor para manter o controle.</p>
+<p>A dependência: 
+Quando o agressor é também o cuidador, a vítima pode temer que a denúncia resulte em abandono total, sem ninguém para oferecer os cuidados básicos de que necessita.</p>
+<p>A invisibilidade social: 
+Uma sociedade que naturaliza o idadismo tende a minimizar a violência contra o idoso. Frases como "é coisa de família" ou "ela está ficando senil" são formas de invisibilizar o abuso e reforçar o silêncio.</p>
+ </section>
+    <hr>
+
+    <!-- Cards: Tipos de violência -->
+    <section class="tipos-violencia">
+      <h1>Tipos de violência</h1>
+      <div class="violencias">
+        <div class="violencia" onclick="toggleCard(this)">
+          <p class="titulo">Física</p>
+          <p class="desc">Uso de força que causa dor, ferimento ou incapacidade.</p>
+        </div>
+        <div class="violencia" onclick="toggleCard(this)">
+          <p class="titulo">Psicológica</p>
+          <p class="desc">Xingamentos, isolamento, humilhação e chantagem emocional.</p>
+        </div>
+        <div class="violencia" onclick="toggleCard(this)">
+          <p class="titulo">Financeira</p>
+          <p class="desc">Uso indevido de pensão, cartões e bens patrimoniais.</p>
+        </div>
+        <div class="violencia" onclick="toggleCard(this)">
+          <p class="titulo">Negligência</p>
+          <p class="desc">Omissão de cuidados básicos: higiene, saúde, medicamentos.</p>
+        </div>
+        <div class="violencia" onclick="toggleCard(this)">
+          <p class="titulo">Abandono</p>
+          <p class="desc">Ausência total de responsáveis familiares ou institucionais.</p>
+        </div>
+        <div class="violencia" onclick="toggleCard(this)">
+          <p class="titulo">Sexual</p>
+          <p class="desc">Inclusão não consentida em atos sexuais por força ou ameaça.</p>
+        </div>
+
+      </div>
+    </section>
+    <!-- Saiba mais -->
+    <h1>Saiba mais</h1>
+    <section class="container1">
+      <div class="card">
+        <div class="card-image top-1"></div>
+        <h2>Conheça a Causa</h2>
+        <p>Entenda a origem do Junho Violeta, os dados mais recentes e quem são as vítimas e os agressores no Brasil.</p>
+        <a href="conscientização.html">Leia mais</a>
+      </div>
+      <div class="card">
+        <div class="card-image top-2"></div>
+        <h2>Aprenda a Identificar</h2>
+        <p>Conheça os tipos de violência, os sinais de alerta e o que o Estatuto do Idoso garante como direito.</p>
+        <a href="identificação.html">Leia mais</a>
+      </div>
+      <div class="card">
+        <div class="card-image top-3"></div>
+        <h2>Rede de Apoio</h2>
+        <p>Veja como denunciar, quais serviços estão disponíveis e como você pode ajudar um idoso em situação de risco.</p>
+        <a href="prevenção.html">Leia mais</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>Disque 100 — Direitos Humanos (24h, gratuito, anônimo)</p>
+    <p>190 — Polícia Militar (situações de risco imediato)</p>
+    <p>197 — Denúncia Online PCDF</p>
+    <p>WhatsApp 3103-7616 — Central Judicial do Idoso (Brasília)</p>
+    <section class="button">
+      <a href="prevenção.html" class="btn btn-5">Como denunciar &rarr;</a>
+    </section>
+    <center><p>Ministério dos Direitos Humanos e da Cidadania · Junho Violeta 2025</p></center>
+    <p> &copy; Alícia Passo | UCB</p>
+  </footer>
+
+</div>
+
+<!-- SCRIPTS (sempre no final do body) -->
+<script>
+  /* Gráficos */
+  const doughnutOpts = {
+    responsive: true,
+    maintainAspectRatio: false,
+    cutout: '65%',
+    plugins: {
+      legend: { display: false },
+      tooltip: { callbacks: { label: c => ' ' + c.parsed.toFixed(1) + '%' } }
+    }
+  };
+
+  new Chart(document.getElementById('c1'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Mulheres', 'Homens'],
+      datasets: [{ data: [65.8, 34.2], backgroundColor: ['#6B3FA0', '#B085D0'], borderWidth: 0 }]
+    },
+    options: doughnutOpts
+  });
+
+  new Chart(document.getElementById('c2'), {
+    type: 'bar',
+    data: {
+      labels: ['60–69 anos', '70–79 anos', '80+ anos'],
+      datasets: [{ data: [43, 35, 22], backgroundColor: ['#6B3FA0', '#9B6DC0', '#C9A0E0'], borderWidth: 0, borderRadius: 4 }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => ' ' + c.parsed.y + '%' } } },
+      scales: {
+        x: { ticks: { font: { size: 11 }, color: '#888' }, grid: { display: false }, border: { display: false } },
+        y: { beginAtZero: true, max: 60, ticks: { callback: v => v + '%', font: { size: 11 }, color: '#888' }, grid: { color: 'rgba(0,0,0,0.06)' }, border: { display: false } }
+      }
+    }
+  });
+
+  new Chart(document.getElementById('c3'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Brancas', 'Pretas e pardas', 'Outras'],
+      datasets: [{ data: [49, 47.8, 3.2], backgroundColor: ['#6B3FA0', '#9B6DC0', '#DCC0EE'], borderWidth: 0 }]
+    },
+    options: doughnutOpts
+  });
+
+  new Chart(document.getElementById('c4'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Filhos/filhas', 'Vizinhos', 'Netos', 'Outros'],
+      datasets: [{ data: [54.8, 6, 4.4, 34.8], backgroundColor: ['#6B3FA0', '#9B6DC0', '#B085D0', '#DCC0EE'], borderWidth: 0 }]
+    },
+    options: doughnutOpts
+  });
+
+
+</script>
+
+</body>
+</html>
